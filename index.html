@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Yousef & Sandra ❤️</title>
+
+<style>
+
+body{
+margin:0;
+font-family:'Segoe UI', sans-serif;
+overflow:hidden;
+text-align:center;
+color:white;
+background-color: black;
+transition:1s;
+}
+
+/* نجوم */
+.star{
+position:absolute;
+width:2px;
+height:2px;
+background:white;
+animation: twinkle 2s infinite alternate;
+}
+@keyframes twinkle{
+from{opacity:0.2;}
+to{opacity:1;}
+}
+
+/* شاشة القفل */
+#lock{
+position:absolute;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.85);
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+
+input{
+padding:12px;
+border-radius:20px;
+border:none;
+margin:10px;
+width:230px;
+text-align:center;
+font-weight:bold;
+}
+
+button{
+padding:10px 20px;
+border-radius:20px;
+border:none;
+cursor:pointer;
+background:#ff4d6d;
+color:white;
+font-size:16px;
+font-weight:bold;
+}
+
+.glow{
+font-size:36px;
+animation: glow 2s infinite alternate;
+font-weight:bold;
+}
+
+@keyframes glow{
+from{text-shadow:0 0 10px #fff;}
+to{text-shadow:0 0 25px #ff4d6d;}
+}
+
+/* الظرف */
+.envelope{
+width:280px;
+height:180px;
+background:white;
+margin:150px auto;
+position:relative;
+border-radius:10px;
+cursor:pointer;
+transition:1s;
+}
+
+.flap{
+position:absolute;
+width:0;
+height:0;
+border-left:140px solid transparent;
+border-right:140px solid transparent;
+border-bottom:90px solid #ff4d6d;
+top:-90px;
+left:0;
+transition:1s;
+}
